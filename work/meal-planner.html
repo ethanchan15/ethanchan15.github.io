@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meal Planner for iOS — Ethan Chan</title>
+  <meta name="description" content="An iOS app that plans a college student's week of dinners and turns it into one shopping list, sorted by store, within a budget.">
+  <link rel="icon" href="../assets/doodles/button.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Major+Mono+Display&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Ethan Chan, home"><img src="../assets/doodles/spool.svg" alt="" width="26" height="28">ethan chan</a>
+      <nav aria-label="Main">
+        <a href="../index.html#work" aria-current="page">Work</a>
+        <a href="../index.html#play" class="hide-sm">The Rack</a>
+        <a href="../index.html#about">About</a>
+        <a href="../assets/ethan-chan-resume.pdf" class="resume">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap cs-hero">
+      <a class="back" href="../index.html#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All work</a>
+      <h1 class="reveal">Meal Planner <em>for iOS</em></h1>
+      <p class="sum reveal">An iOS app that plans a college student's week of meals and turns it into one shopping list, sorted by the store most likely to carry each item.</p>
+      <dl class="facts reveal">
+        <div><dt>Role</dt><dd>Product owner and designer. Claude Code wrote the code.</dd></div>
+        <div><dt>Context</dt><dd>CS 124 independent project, UIUC</dd></div>
+        <div><dt>Timeline</dt><dd>Oct 6 – Dec 15, 2026</dd></div>
+        <div><dt>Stack</dt><dd>Swift, SwiftUI, SwiftData, Supabase, Claude API</dd></div>
+      </dl>
+    </div>
+
+    <div class="wrap">
+      <figure class="cs-cover reveal" style="--bg:#fdfbf3">
+        <div class="screens">
+          <img src="../assets/img/mp-welcome.jpg" alt="Welcome screen with Chef the kiwi mascot: plan the week's dinners in one tap, one shopping list sorted by store, see what you spend on groceries." width="552" height="1200">
+          <img src="../assets/img/mp-week.jpg" alt="This Week screen: 13 of 14 meals planned, about $66.50 in groceries, calories and protein per day, and the week's meals by day." width="552" height="1200">
+          <img src="../assets/img/mp-shopping.jpg" alt="Shopping List grouped under ALDI, with checked-off items crossed out, pack sizes, and estimated prices." width="552" height="1200">
+          <img src="../assets/img/mp-recipe.jpg" alt="Chicken Fried Rice recipe page: makes 4 meals in 25 minutes, about $21.25 in groceries, 490 calories and 38 g protein per serving." width="552" height="1200">
+        </div>
+      </figure>
+      <p style="font-size:.85rem;color:var(--ink-2);margin-top:10px">Screens are from the app's demo mode, which uses made-up data and shows an orange DEMO tag.</p>
+    </div>
+
+    <div class="wrap cs-body">
+      <section class="cs-section">
+        <h2><span>01</span>The problem</h2>
+        <div class="prose">
+          <p class="big">Walking into a grocery store with no plan, not knowing what that store carries, is overwhelming.</p>
+          <p>I'm moving into an apartment next year, and I want my roommates and me to cook instead of eating out. Cooking for yourself means a lot of small decisions: what to make, where to buy each ingredient, what it costs, and what to do with half a pack of chicken. I wanted one app that plans the week, tells you where to buy things, and tracks the cost. It's built for college students in Champaign–Urbana, and I'm the first user.</p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>02</span>What it does</h2>
+        <div class="prose">
+          <ul>
+            <li><strong>Plan the week.</strong> "Plan my week for me" fills lunch and dinner with batch-cook recipes, and leftovers cover the next days' lunches. It shows the grocery cost, calories and protein, and can fit a weekly budget.</li>
+            <li><strong>One shopping list.</strong> Every recipe merges into one list, grouped by store, in real pack sizes. Tap an ingredient to see which of 14 local stores carry it, with price and aisle.</li>
+            <li><strong>Cook and rank.</strong> A step-by-step cook mode, below. After cooking you rank the dish against others, and the planner favors what you rank higher.</li>
+            <li><strong>Friends and roommates.</strong> A friends-only recipe feed, and a shared pantry and shopping list for an apartment.</li>
+          </ul>
+          <div class="fig-row" style="--n:2;max-width:620px">
+            <figure class="fig tall"><div class="frame"><img src="../assets/img/mp-recipes.jpg" alt="Recipes tab: search, import from a video, category filters, My rankings, and Uses what you have." loading="lazy"></div><figcaption>Recipes, with your rankings.</figcaption></figure>
+            <figure class="fig tall"><div class="frame"><img src="../assets/img/mp-friends.jpg" alt="Explore, Friends tab: a recipe sent by a friend with a note, and a feed of what your friends are cooking." loading="lazy"></div><figcaption>Friends post and send recipes.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>03</span>Cooking with your hands full</h2>
+        <div class="prose">
+          <p class="big">A recipe app is hardest to use at the moment you need it most.</p>
+          <p>Scrolling back through a recipe to find my place mid-cooking wasn't intuitive, so I designed cook mode for someone standing at the stove:</p>
+          <ul>
+            <li><strong>One step at a time,</strong> large, with the screen kept on. It was "way easier than scrolling."</li>
+            <li><strong>Timers from the recipe.</strong> "Simmer 15 minutes" gets a Start timer button.</li>
+            <li><strong>Hands-free.</strong> It reads steps aloud and follows "next" or "start timer," and "Chef, how much BBQ sauce?" gets a spoken answer. The "Chef" wake word was my idea, so everyday kitchen talk never leaves the phone.</li>
+          </ul>
+          <p>The real test is still ahead: a whole recipe with the phone on the counter, never touching it.</p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>04</span>Key decisions</h2>
+        <div class="prose">
+          <p class="big">Most of the project's real work was deciding.</p>
+          <ul>
+            <li><strong>Prices students log, plus labeled estimates.</strong> No Champaign grocery chain has a public price API, and scraping store sites would break their terms.</li>
+            <li><strong>Built-in recipes first.</strong> Big international recipe databases were unrealistic for students, so 32 batch-cook recipes come first.</li>
+            <li><strong>A pantry you never type into.</strong> Amounts are tracked from what you cook. Full/Half/Low buttons were built, then removed.</li>
+            <li><strong>Sign-in is optional,</strong> so a classmate can try it right away.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>05</span>Working with an AI agent</h2>
+        <div class="prose">
+          <p>I don't write code by hand in this project. Claude Code wrote it, and my job was the product: deciding what to build, judging whether it was right, and saying no. When there was a real choice, Claude laid out a few options, sometimes as Figma mockups, and I picked one. A written plan recorded every decision with dates and reasons, so each session started where the last one ended.</p>
+          <p>A feature counted as done only after I tried it myself. After it worked normally, we tried on purpose to break it with double taps, midnight, emoji and no internet. That caught real bugs, like a double-tapped Save that logged a $12.34 trip as $24.68. I also checked every screen at the largest text sizes, in dark mode, and with VoiceOver.</p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>06</span>What I learned</h2>
+        <div class="prose">
+          <ul>
+            <li><strong>Deciding is the hard part.</strong> Claude could build almost anything I described, so the real work was choosing what to build and what to cut.</li>
+            <li><strong>Trying it beats assuming it works.</strong> Several features passed every test but still felt wrong in my hands.</li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="wrap">
+      <a class="next-cs" href="thrift-at-the-bins.html"><p class="kicker">Next case study</p><b>Thrift at the Bins →</b></a>
+      <footer class="mini-foot"><span>© 2026 Ethan Chan</span><a href="mailto:echan15@illinois.edu">echan15@illinois.edu</a></footer>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ethan Chan — designer &amp; developer</title>
+  <meta name="description" content="Ethan Chan studies Computer Science + Advertising at the University of Illinois. UX case studies, apps, games, and things I've sewn.">
+  <meta property="og:title" content="Ethan Chan — designer & developer">
+  <meta property="og:description" content="UX case studies, apps, games, and things I've sewn. One of one.">
+  <meta property="og:image" content="https://ethanchan15.github.io/assets/img/mtd-final-title.jpg">
+  <meta property="og:url" content="https://ethanchan15.github.io/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ethanchan15.github.io/">
+  <link rel="icon" href="assets/doodles/button.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Major+Mono+Display&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Shared filter that makes doodles wobble like hand-drawn animation. site.js changes the seed. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="wobble" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence id="wobble-noise" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="1"/>
+      <feDisplacementMap in="SourceGraphic" scale="3.2"/>
+    </filter>
+    <symbol id="hanger" viewBox="0 0 200 70">
+      <path d="M100 30 V22 C100 16 106 14 106 8 C106 3 102 0 98 0 C94 0 91 3 91 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M100 30 L8 62 C2 64 3 69 9 69 H191 C197 69 198 64 192 62 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="Ethan Chan, home"><img src="assets/doodles/spool.svg" alt="" width="26" height="28">ethan chan</a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#play" class="hide-sm">The Rack</a>
+        <a href="#about">About</a>
+        <a href="assets/ethan-chan-resume.pdf" class="resume">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: the name, the doodles, and a hang tag on the end of the thread -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero-stage">
+          <p class="hello">hi, I'm</p>
+          <h1 aria-label="Ethan Chan"><span class="row" aria-hidden="true">ethan</span><span class="row" aria-hidden="true">chan</span></h1>
+          <svg class="thread-under" viewBox="0 0 980 60" fill="none" aria-hidden="true">
+            <path d="M6 30 C120 8 210 52 330 30 S520 6 640 30 S820 54 900 26 C930 16 952 22 948 36 C944 50 918 46 924 32" stroke="#e5212f" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+
+          <div class="doodles">
+            <a class="doodle d-kiwi" href="work/meal-planner.html" style="--i:0" aria-label="Meal Planner case study"><span class="nudge" aria-hidden="true">click me!</span><img src="assets/doodles/kiwi.svg" alt=""><span class="tip">meal planner</span></a>
+            <a class="doodle d-spool" href="#bags" style="--i:1" aria-label="Sewing tutorials for my bags"><img src="assets/doodles/spool.svg" alt=""><span class="tip">my bags</span></a>
+            <a class="doodle d-bus" href="work/mtd-connect.html" style="--i:2" aria-label="MTD Connect Redesign case study"><img src="assets/doodles/bus.svg" alt=""><span class="tip">mtd connect</span></a>
+            <a class="doodle d-button" href="#beanies" style="--i:3" aria-label="Fleece beanies project"><img src="assets/doodles/button.svg" alt=""><span class="tip">the beanies</span></a>
+            <a class="doodle d-tshirt" href="work/thrift-at-the-bins.html" style="--i:4" aria-label="Thrift at the Bins case study"><img src="assets/doodles/tshirt.svg" alt=""><span class="tip">thrift at the bins</span></a>
+            <a class="doodle d-pin" href="#about" style="--i:5" aria-label="About Ethan"><img src="assets/doodles/pincushion.svg" alt=""><span class="tip">about</span></a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <div class="seam" aria-hidden="true"></div>
+
+    <!-- WORK: case studies -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Case studies</p>
+            <h2 class="section-title">Work</h2>
+          </div>
+        </div>
+
+        <div class="work-list">
+          <a class="work-item reveal" href="work/mtd-connect.html">
+            <div class="work-media contain" style="--bg:#16243c"><img src="assets/img/mtd-home.jpg" alt="Three redesigned MTD Connect screens: a ride calendar, ride options with prices, and ride details with the expected price before booking." loading="lazy"></div>
+            <div class="work-text">
+              <p class="meta">Design Innovation · Team of 6 · 2026</p>
+              <h3>MTD Connect Redesign</h3>
+              <p>Our team of six redesigned the late-night ride app that half the students we surveyed had never heard of. I worked on payments and scheduling, so you can see what a ride costs before you book it.</p>
+              <span class="work-cta">Read the case study →</span>
+            </div>
+          </a>
+          <a class="work-item reveal" href="work/meal-planner.html">
+            <div class="work-media screens" style="--bg:#dcebd8">
+              <img src="assets/img/mp-week.jpg" alt="" loading="lazy">
+              <img src="assets/img/mp-shopping.jpg" alt="Meal Planner screens: the week's plan, a shopping list grouped by store, and a recipe page." loading="lazy">
+              <img src="assets/img/mp-recipe.jpg" alt="" loading="lazy">
+            </div>
+            <div class="work-text">
+              <p class="meta">CS 124 · Swift · 2026</p>
+              <h3>Meal Planner for iOS</h3>
+              <p>An iPhone app that plans your week of meals and turns it into one shopping list, sorted by store and kept under your budget. I designed it and made the product decisions, and Claude Code wrote the code.</p>
+              <span class="work-cta">Read the case study →</span>
+            </div>
+          </a>
+          <a class="work-item reveal" href="work/thrift-at-the-bins.html">
+            <div class="work-media" style="--bg:#15171c"><img src="assets/img/bins-title.jpg" alt="Thrift at the Bins title screen over a warehouse full of blue thrift bins." loading="lazy"></div>
+            <div class="work-text">
+              <p class="meta">Roblox Studio · Lua · 2026–</p>
+              <h3>Thrift at the Bins</h3>
+              <p>A Roblox game where you dig through thrift bins hoping to pull something rare, then style it in a fitting room, collect it in a lookbook, or trade it. I'm scripting it in Lua and modeling the shoes myself.</p>
+              <span class="work-cta">Read the case study →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="seam" aria-hidden="true"></div>
+
+    
+
+    <div class="seam" aria-hidden="true"></div>
+
+    <!-- MORE: the rack -->
+    <section class="section" id="play">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">More projects</p>
+            <h2 class="section-title">The rack</h2>
+          </div>
+        </div>
+
+        <div class="bin reveal">
+          <svg class="line" viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 6 Q500 94 1010 6" fill="none" stroke="#e5212f" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+          <div class="rack-line" id="bin">
+            <button class="hang" id="shop" type="button" data-open="dlg-shop" style="--n:0" aria-haspopup="dialog">
+              <span class="peg" aria-hidden="true"></span>
+              <img src="assets/doodles/rack-hoodie.svg" alt="">
+              <span class="hang-tag"><b>thesimplestaples</b><small>700+ pieces sold</small></span>
+            </button>
+            <button class="hang" id="bags" type="button" data-open="dlg-bags" style="--n:1" aria-haspopup="dialog">
+              <span class="peg" aria-hidden="true"></span>
+              <img src="assets/doodles/rack-bag.svg" alt="">
+              <span class="hang-tag"><b>Sewing tutorials</b><small>3 bags, 3 guides</small></span>
+            </button>
+            <button class="hang" id="beanies" type="button" data-open="dlg-beanies" style="--n:2" aria-haspopup="dialog">
+              <span class="peg" aria-hidden="true"></span>
+              <img src="assets/doodles/rack-beanie.svg" alt="">
+              <span class="hang-tag"><b>Fleece → beanies</b><small>100+ donated</small></span>
+            </button>
+          </div>
+          <p class="rack-hint">tap an item to see it</p>
+        </div>
+        <dialog class="rack-panel" id="dlg-shop" aria-label="thesimplestaples">
+          <button class="rack-close" type="button" aria-label="Close">×</button>
+            <article class="card">
+              <div class="card-media shop-trio">
+                <img src="assets/img/shop-beetles-tee.jpg" alt="Cream Beatles Abbey Road all-over print tee" loading="lazy">
+                <img src="assets/img/shop-pink-polo.jpg" alt="Pink Polo Ralph Lauren polo" loading="lazy">
+                <img src="assets/img/shop-loafers.jpg" alt="Brown woven tassel loafers" loading="lazy">
+              </div>
+              <div class="card-body">
+                <p class="meta">Depop · Vintage resale · 2022–26</p>
+                <h3>thesimplestaples</h3>
+                <p>I ran a vintage shop on Depop from 2022 to 2026 and did everything myself, from sourcing and photos to shipping. It sold more than 700 pieces for over $18K and kept a 5.0 rating across 200+ reviews.</p>
+              </div>
+            </article>
+        </dialog>
+        <dialog class="rack-panel" id="dlg-bags" aria-label="Sewing tutorials">
+          <button class="rack-close" type="button" aria-label="Close">×</button>
+            <article class="card">
+              <div class="card-media bags">
+                <img src="assets/doodles/tote-bag.svg" alt="Line drawing of a tote bag">
+                <img src="assets/doodles/jeans-bag.svg" alt="Line drawing of a handbag made from jeans">
+                <img src="assets/doodles/work-pants-bag.svg" alt="Line drawing of a shoulder bag made from work pants">
+              </div>
+              <div class="card-body">
+                <p class="meta">Sewing · Pattern making</p>
+                <h3>Sewing tutorials</h3>
+                <p>Step-by-step guides I wrote for three bags I sew: a tote, a handbag made from old jeans, and a shoulder bag made from work pants.</p>
+                <a class="link" href="https://claude.ai/artifact/W5HNtjYaW6atR5eorzbtXL" target="_blank" rel="noopener">See the tutorials ↗</a>
+              </div>
+            </article>
+        </dialog>
+        <dialog class="rack-panel" id="dlg-beanies" aria-label="Fleece → beanies">
+          <button class="rack-close" type="button" aria-label="Close">×</button>
+            <article class="card">
+              <div class="card-media"><img src="assets/img/beanies-stack.jpg" alt="A pile of handmade fleece beanies in white and light blue, some with stitched stars and crosses, one with a Winnie the Pooh patch." loading="lazy"></div>
+              <div class="card-body">
+                <p class="meta">Upcycling · Community · 2025–26</p>
+                <h3>Fleece blankets → beanies</h3>
+                <p>I started a project to turn discarded fleece blankets into beanies, and we sewed and donated more than 100 through Sacred Heart Community Service in San Jose.</p>
+                <p class="link-row">Watch the process:
+                  <a class="link" href="assets/video/beanies-cutting.mp4" data-video="Cutting out 50 beanies">Cutting ▶</a>
+                  <a class="link" href="assets/video/beanies-sewing.mp4" data-video="Sewing them up">Sewing ▶</a>
+                  <a class="link" href="assets/video/beanies-camo.mp4" data-video="A camo fleece batch">A camo batch ▶</a>
+                </p>
+              </div>
+            </article>
+        </dialog>
+      </div>
+    </section>
+
+    <div class="seam" aria-hidden="true"></div>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <p class="kicker">About</p>
+          <p class="about-lede" style="margin-top:18px">I'm Ethan. I like seeing the potential in things, from discarded jeans that could become a bag to an app that could work better for the people using it.</p>
+          <div class="about-copy">
+            <p>I'm from San Jose and study Computer Science + Advertising at the University of Illinois. Computer science teaches me how to build something, and advertising teaches me why people would want it.</p>
+            <p>Running a resale shop taught me how people search and where they get confused. I've also taught English in rural Taiwan and helped more than 200 kids learn Mandarin.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT: make an offer -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="kicker">Contact</p>
+        <h2>make an<br>offer.</h2>
+        <p class="contact-sub">I'm looking for design and development internships, and I'm always happy to talk about a project. Send me an email.</p>
+        <div class="offer-row">
+          <a class="btn-offer" href="mailto:echan15@illinois.edu">Email me</a>
+          <a class="btn-ghost" href="assets/ethan-chan-resume.pdf">View the resume</a>
+        </div>
+        <p class="mail-line">or write to <a href="mailto:echan15@illinois.edu">echan15@illinois.edu</a></p>
+        <div class="foot">
+          <span>© <span id="year">2026</span> Ethan Chan</span>
+          <span>Designed by me, built with Claude Code.</span>
+        </div>
+      </div>
+    </section>
+    <dialog class="player" id="player" aria-label="Video">
+      <div class="player-bar"><p class="player-title" id="player-title"></p><button type="button" class="player-close" id="player-close" aria-label="Close video">×</button></div>
+      <video id="player-video" controls playsinline muted preload="none"></video>
+    </dialog>
+  </main>
+</body>
+</html>

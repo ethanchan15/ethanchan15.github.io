@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thrift at the Bins — Ethan Chan</title>
+  <meta name="description" content="A Roblox game about digging through thrift outlet bins, and how I designed it with Claude, ChatGPT, Nilo and Blender.">
+  <link rel="icon" href="../assets/doodles/button.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Major+Mono+Display&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Ethan Chan, home"><img src="../assets/doodles/spool.svg" alt="" width="26" height="28">ethan chan</a>
+      <nav aria-label="Main">
+        <a href="../index.html#work" aria-current="page">Work</a>
+        <a href="../index.html#play" class="hide-sm">The Rack</a>
+        <a href="../index.html#about">About</a>
+        <a href="../assets/ethan-chan-resume.pdf" class="resume">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap cs-hero">
+      <a class="back" href="../index.html#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All work</a>
+      <h1 class="reveal">Thrift at the Bins</h1>
+      <p class="sum reveal">A Roblox game where you dig through big blue thrift-outlet bins, pull out something good, and turn your finds into outfits worth showing off.</p>
+      <dl class="facts reveal">
+        <div><dt>Role</dt><dd>Solo designer and developer. Claude helped me write the Luau.</dd></div>
+        <div><dt>Tools</dt><dd>Roblox Studio, Luau, Claude, ChatGPT, Nilo, Blender</dd></div>
+        <div><dt>Timeline</dt><dd>June 2026 – now</dd></div>
+        <div><dt>Status</dt><dd>In development</dd></div>
+      </dl>
+    </div>
+
+    <div class="wrap">
+      <figure class="cs-cover reveal"><img src="../assets/img/tb-cover.jpg" alt="Game thumbnail: a Roblox avatar in a puffer jacket holds a sneaker up over a blue thrift bin, under the title Thrift at the Bins: dig, find grails, trade." width="1600" height="900"></figure>
+    </div>
+
+    <div class="wrap cs-body">
+      <section class="cs-section">
+        <h2><span>01</span>The idea</h2>
+        <div class="prose">
+          <p class="big">I've spent a lot of time digging through the Goodwill bins.</p>
+          <p>At a Goodwill Outlet, clothes come out in huge blue bins and everyone digs through the same piles. Most of it is nothing, and the fun is in searching until you pull out something that fits your taste. I've been thrifting for years and ran a vintage shop on Depop, and that feeling of finding something good is what keeps me going back.</p>
+          <p>That felt like a great idea for a game. Roblox has plenty of simulators where you click to earn money and buy upgrades, but none of them feel like actually thrifting. I wanted the opposite: a game where what you find, and what you do with it, depends on your taste instead of how much money you have.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span>02</span>Mock it up, then build it</h2>
+        <div class="prose">
+          <p>I wrote a visual identity and a list of things the game should never look like, and Claude worked from them. New features go in a set order: we talk it through, Claude mocks up options, I pick one, and then it gets built. For the title screen I compared two directions before settling on a third.</p>
+          <div class="fig-row" style="--n:3">
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-hero-a.jpg" alt="Title screen mockup A: a black screen with a green dig in panel and three featured pieces." loading="lazy"></div><figcaption>Mockup A, close to my reference.</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-hero-b.jpg" alt="Title screen mockup B: the same layout with the warehouse showing through behind it." loading="lazy"></div><figcaption>Mockup B, with the warehouse showing through.</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-hero-built.jpg" alt="The built title screen: the Thrift at the Bins logo over the warehouse, with Start thrifting and How it works buttons." loading="lazy"></div><figcaption>What I built: lighter, with one clear button.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span>03</span>Making it with AI</h2>
+        <div class="prose">
+          <p>I can't model or illustrate from scratch, so AI made the pieces and I decided what fit. I generated the shoes as 3D models with Nilo, cleaned them up in Blender, and brought them into Roblox Studio. The bin started as an AI-generated model too.</p>
+          <div class="fig-row" style="--n:3">
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-model-loafer.jpg" alt="3D model of a pair of burgundy penny loafers." loading="lazy"></div><figcaption>Burgundy loafers.</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-model-hightop.jpg" alt="3D model of a white wedge high-top sneaker with velcro straps." loading="lazy"></div><figcaption>The Isabel Marant sneaker.</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-model-bin.jpg" alt="3D model of a blue thrift bin on a wheeled metal frame, filled with clothes." loading="lazy"></div><figcaption>A thrift bin.</figcaption></figure>
+          </div>
+          <figure class="fig" style="max-width:520px"><div class="frame"><img src="../assets/img/tb-early.jpg" alt="An early inventory screen titled My Thrift Collection, showing Burgandy Loafers for $15 and Isabella Marants for $100 with Sell and List for Trade buttons." loading="lazy"></div><figcaption>August 2026: the first inventory, with those two shoes.</figcaption></figure>
+          <p>For the Lookbook, a set of magazine issues where each one asks you to complete a look, I found real vintage magazines and had ChatGPT redo them with Roblox characters and the game's parody brands. ChatGPT also gave the game icon its final polish.</p>
+          <div class="fig-row" style="--n:2;max-width:560px">
+            <figure class="fig tall"><div class="frame"><img src="../assets/img/tb-mag-ref.jpg" alt="A real Japanese vintage sneaker magazine cover with Nike high-tops on a yellow background." loading="lazy"></div><figcaption>The reference: a real vintage sneaker magazine.</figcaption></figure>
+            <figure class="fig tall"><div class="frame"><img src="../assets/img/tb-mag-final.jpg" alt="The ChatGPT version: the same yellow cover, retitled Nikey Vintage, with Roblox-style sneakers and game brands." loading="lazy"></div><figcaption>The game version, for the Court Classics issue.</figcaption></figure>
+          </div>
+          <div class="fig-row" style="--n:3">
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-icon1.jpg" alt="Version 1: the words Thrift at the Bins in blue block letters with a Dig in badge." loading="lazy"></div><figcaption>v1: just the logo.</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-icon2.jpg" alt="Version 2: a Roblox character holding a sneaker over a bin, built from the game." loading="lazy"></div><figcaption>v2: a scene from the game.</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-icon3.jpg" alt="Version 3: the same scene, more polished, with brighter lighting." loading="lazy"></div><figcaption>v3: polished with ChatGPT.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span>04</span>Fixing what felt off</h2>
+        <div class="prose">
+          <p>A lot of the work was playtesting, noticing what felt wrong, and describing it to Claude. On phones, the text menu covered a big part of the screen, so phones now get a slim column of icons while computers keep the labels.</p>
+          <div class="fig-row" style="--n:2">
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-phone-before.jpg" alt="Before, on iPhone: a text menu down the left side covers part of the screen." loading="lazy"></div><figcaption>Before, on iPhone: the text menu took up a big part of the screen.</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-phone-after.jpg" alt="After, on iPhone: a slim column of icons replaces the text menu." loading="lazy"></div><figcaption>After: icons only on phones, with labels kept on computers.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+<section class="cs-section">
+        <h2><span>05</span>Rethinking the dig</h2>
+        <div class="prose">
+          <p class="big">The first dig worked, but it picked pieces for you.</p>
+          <p>Pressing E at a bin started a reel of clothes that spun and stopped on one piece. It looked good, but the game chose what you found, which took the taste out of finding. So I decided to remove it, even though it was finished.</p>
+          <figure class="fig"><div class="frame"><img src="../assets/img/tb-reel.jpg" alt="The current dig: a reel of clothing cards spins over the bin and lands on one piece." loading="lazy"></div><figcaption>The current dig: a reel that lands on one piece.</figcaption></figure>
+          <p>In the new version, which is mocked up and next to build, you look into the bin, pull pieces out, and flip them over to read the tag. Rarity and value stay hidden. You keep three per visit, then everything is revealed. About one in five branded pieces is off-brand, like Jorbdans or Sketchers, which you can only catch by reading the tag.</p>
+          <div class="fig-row" style="--n:2">
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-dig-mock.jpg" alt="Dig mockup: a Jordbans 1 High sneaker held up beside the player, its tag, condition and size listed, rarity and value shown as question marks." loading="lazy"></div><figcaption>Mockup: inspect a piece, with rarity and value hidden.</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/tb-reveal.jpg" alt="Reveal mockup: three picks revealed, an off-brand Jorbdans for $8, a Legendary Jordbans for $2,400, and Sketchers Runners for $35." loading="lazy"></div><figcaption>Mockup: the reveal, where an off-brand pair is worth $8 and the real one $2,400.</figcaption></figure>
+          </div>
+          <p><strong>Next:</strong> a flea market where every player arranges a booth and sets prices, with a weekly vote for the best booths and outfits, so the leaderboard rewards taste instead of money.</p>
+        </div>
+      </section>
+      <section class="cs-section">
+        <h2><span>06</span>What I learned</h2>
+        <div class="prose">
+          <ul>
+            <li><strong>Seeing options beats describing them.</strong> Picking between mockups was faster than explaining what I wanted, and AI made the art and 3D pieces I couldn't, so my job was deciding what was right.</li>
+            <li><strong>A finished feature can still be the wrong one.</strong> The reel worked, but it went against the point of the game, so it's being replaced.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div class="wrap">
+      <a class="next-cs" href="mtd-connect.html"><p class="kicker">Next case study</p><b>MTD Connect Redesign →</b></a>
+      <footer class="mini-foot"><span>© 2026 Ethan Chan</span><a href="mailto:echan15@illinois.edu">echan15@illinois.edu</a></footer>
+    </div>
+  </main>
+</body>
+</html>

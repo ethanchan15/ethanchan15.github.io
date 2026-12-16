@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1432" viewBox="20 -40 460 610" stroke-linejoin="round" stroke-linecap="round">
+  <!-- shoulder strap, attached at the top corners -->
+  <path d="M70 300 C78 -110 424 -110 432 300" fill="none" stroke="#111111" stroke-width="18"/>
+  <path d="M70 300 C78 -110 424 -110 432 300" fill="none" stroke="#2e2e2e" stroke-width="13.5"/>
+  <path d="M70 300 C78 -110 424 -110 432 300" fill="none" stroke="#c4c4c4" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- body: wide, rounded bottom, right side bulging slightly -->
+  <path d="M60 290 H440 C458 360 464 462 446 512 Q430 552 376 556 H118 Q66 552 58 510 C52 444 54 362 60 290 Z" fill="#4a4a4a" stroke="#111111" stroke-width="2.5"/>
+
+  <!-- front hip pocket opening and coin pocket -->
+  <path d="M346 320 C352 368 392 390 452 392" fill="none" stroke="#111111" stroke-width="2"/>
+  <path d="M356 320 C362 360 396 380 453 382" fill="none" stroke="#c4c4c4" stroke-width="1" stroke-dasharray="5 4"/>
+  <path d="M366 324 L410 324 L408 358 L370 354 Z" fill="none" stroke="#c4c4c4" stroke-width="1" stroke-dasharray="4 3"/>
+  <circle cx="348" cy="325" r="3" fill="#9a9a9a" stroke="#111111" stroke-width="1"/>
+  <circle cx="446" cy="390" r="3" fill="#9a9a9a" stroke="#111111" stroke-width="1"/>
+
+  <!-- fly, slanting down to a J-curve near the bottom centre -->
+  <line x1="302" y1="320" x2="286" y2="530" stroke="#111111" stroke-width="2"/>
+  <path d="M322 320 L304 494 Q298 528 266 536" fill="none" stroke="#c4c4c4" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+  <!-- large carpenter pocket on the left -->
+  <path d="M80 340 L240 332 L242 514 Q242 528 228 528 H128 Q86 526 82 486 Z" fill="#5c5c5c" stroke="#111111" stroke-width="2"/>
+  <path d="M84 350 L238 342" fill="none" stroke="#c4c4c4" stroke-width="1" stroke-dasharray="5 4"/>
+  <path d="M89 356 L91 484 Q94 516 130 519 H226 Q234 519 234 511 L232 350" fill="none" stroke="#c4c4c4" stroke-width="1" stroke-dasharray="5 4"/>
+  <rect x="146" y="352" width="32" height="14" rx="1.5" fill="#9a9a9a" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- waistband, slightly gathered -->
+  <path d="M58 290 H442 L443.5 320 H56.5 Z" fill="#3a3a3a" stroke="#111111" stroke-width="2.5"/>
+  <line x1="62" y1="297" x2="438" y2="297" stroke="#c4c4c4" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="61" y1="313" x2="439" y2="313" stroke="#c4c4c4" stroke-width="1" stroke-dasharray="5 4"/>
+  <path d="M196 292 Q200 305 196 318 M206 292 Q210 305 206 318" fill="none" stroke="#111111" stroke-width="1.2"/>
+
+  <!-- button above the fly -->
+  <circle cx="314" cy="305" r="6.5" fill="#9a9a9a" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- belt loops -->
+  <g fill="#3a3a3a" stroke="#111111" stroke-width="2">
+    <rect x="146" y="283" width="15" height="46" rx="2"/>
+    <rect x="252" y="283" width="15" height="46" rx="2"/>
+    <rect x="378" y="283" width="15" height="46" rx="2"/>
+  </g>
+  <g stroke="#c4c4c4" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="148" y1="289" x2="159" y2="289"/><line x1="148" y1="323" x2="159" y2="323"/>
+    <line x1="254" y1="289" x2="265" y2="289"/><line x1="254" y1="323" x2="265" y2="323"/>
+    <line x1="380" y1="289" x2="391" y2="289"/><line x1="380" y1="323" x2="391" y2="323"/>
+  </g>
+
+  <!-- strap ends stitched at the corners -->
+  <rect x="61" y="292" width="18" height="30" fill="#2e2e2e" stroke="#111111" stroke-width="2"/>
+  <rect x="423" y="292" width="18" height="30" fill="#2e2e2e" stroke="#111111" stroke-width="2"/>
+  <g stroke="#c4c4c4" stroke-width="1" stroke-dasharray="3 3" fill="none">
+    <rect x="65" y="297" width="10" height="20"/>
+    <rect x="427" y="297" width="10" height="20"/>
+  </g>
+</svg>

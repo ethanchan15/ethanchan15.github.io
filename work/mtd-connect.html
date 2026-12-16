@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MTD Connect Redesign — Ethan Chan</title>
+  <meta name="description" content="A six-person redesign of MTD Connect, Champaign–Urbana's on-demand ride app, so tired students can get home safely late at night. I designed payment methods and scheduling.">
+  <link rel="icon" href="../assets/doodles/button.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Major+Mono+Display&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Ethan Chan, home"><img src="../assets/doodles/spool.svg" alt="" width="26" height="28">ethan chan</a>
+      <nav aria-label="Main">
+        <a href="../index.html#work" aria-current="page">Work</a>
+        <a href="../index.html#play" class="hide-sm">The Rack</a>
+        <a href="../index.html#about">About</a>
+        <a href="../assets/ethan-chan-resume.pdf" class="resume">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap cs-hero">
+      <a class="back" href="../index.html#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All work</a>
+      <h1 class="reveal">MTD Connect Redesign</h1>
+      <p class="sum reveal">MTD Connect is Champaign–Urbana's on-demand ride app, and it runs SafeRides, the late-night service students use to get home. In Design Innovation's DI Academy, six of us redesigned it around one question: can a tired student get home without fighting the app? I designed the payment methods screen and, with Yamini, the ride scheduling flow.</p>
+      <dl class="facts reveal">
+        <div><dt>Team</dt><dd>6 designers, DI Academy (Design Innovation, UIUC)</dd></div>
+        <div><dt>My part</dt><dd>Interview synthesis · Payment methods · Scheduling (with Yamini)</dd></div>
+        <div><dt>Timeline</dt><dd>Fall 2026</dd></div>
+        <div><dt>Tools</dt><dd>Figma, paper, FigJam</dd></div>
+      </dl>
+    </div>
+
+    <div class="wrap">
+      <figure class="cs-cover reveal" style="--bg:#16243c">
+        <img src="../assets/img/mtd-final-title.jpg" alt="Final presentation title slide: MTD Connect, reimagined. Designers Diana, Rachel, Ethan, Haley, Yamini, Sua. A phone shows the redesigned home screen with a passenger chip and a Where to? field." width="1600" height="900">
+      </figure>
+    </div>
+
+    <div class="wrap cs-body">
+      <section class="cs-section">
+        <h2><span>01</span>The problem</h2>
+        <div class="prose">
+          <p class="big">The students who need SafeRides most are the ones least able to work around a confusing app.</p>
+          <p>We picked MTD Connect because we use it. It's how a lot of us get home after dark, and while exploring it we kept hitting dead ends: buttons that didn't do anything, labels nobody understood, and prices you only learn after the ride.</p>
+          <figure class="fig"><div class="frame"><img src="../assets/img/mtd-competitors.jpg" alt="Competitor audit table comparing MTD Connect with Moovit, Uber, Transit, Google Maps and Ventra across nine features. MTD Connect is limited or missing on every row." loading="lazy" width="1600" height="900"></div><figcaption>Our competitor audit. Against five transit and ride apps, MTD Connect was limited or missing on every feature we compared.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>02</span>Research</h2>
+        <div class="prose">
+          <div class="points">
+            <div class="point"><b>38 survey responses</b><p>Mostly students aged 18–24: how they get around, whether they'd heard of MTD Connect, and how safe they feel.</p></div>
+            <div class="point"><b>10 interviews</b><p>Each with three usability tasks in the real app: book a ride, update rider settings, save a favorite.</p></div>
+          </div>
+          <p>The survey told us who the app is really for. Half the students had never heard of MTD Connect. Only 5% used MTD's own app or website day to day, compared with Google Maps, Uber and Transit. And 8 of 10 riders used it after 9 p.m. It's mostly a late-night safety service, used by people who aren't regulars.</p>
+          <p>I synthesized the interviews. We sorted every note on an affinity board, and three patterns stood out:</p>
+          <figure class="fig"><div class="frame"><img src="../assets/img/mtd-insights.jpg" alt="Interview insights slide with an affinity board of sticky notes grouped by passenger pain points, mislabeling, feelings, and each usability task." loading="lazy" width="1600" height="900"></div></figure>
+          <ul>
+            <li><strong>Unclear labels.</strong> “Micro-transit Concessions” kept people from finding the student and accessibility settings.</li>
+            <li><strong>Misleading controls.</strong> The “+” next to “Me” looked like the way to add a passenger, so people missed the real “Extra Rider” option.</li>
+            <li><strong>Buried features.</strong> Favorites and settings were hard enough to find that people fell back on Transit and Google Maps.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>03</span>Framing it</h2>
+        <div class="prose">
+          <p>We mapped the app's whole information architecture. That surfaced the dead ends: Inbox, pre-scheduling, and adding a payment method were all unresponsive. From there we wrote three “how might we” questions, and each of us took on part of the app.</p>
+          <figure class="fig"><div class="frame"><img src="../assets/img/mtd-hmw.jpg" alt="How might we slide: 1, make students aware of MTD Connect as a trusted SafeRides option; 2, make booking simple enough for a tired or impaired student; 3, make labels clear enough for first-time riders." loading="lazy" width="1600" height="856"></div></figure>
+          <p>My IA proposal was about money. Riders should see a price while they book, not after, and fares and passes should get their own section instead of hiding under “concessions”.</p>
+          <figure class="fig"><div class="frame"><img src="../assets/img/mtd-ia-new.jpg" alt="New information architecture: Book a Ride branches to Price Information, Share Ride, and Add passengers then Final price. A separate Fares and Passes section lists school fare, U of I student, DASH card, veterans pass, monthly or annual pass, and transfers." loading="lazy" width="1600" height="900"></div></figure>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>04</span>Payment methods</h2>
+        <div class="prose">
+          <p class="big">The original screen had an “Add a new payment method” button that couldn't add anything.</p>
+          <p>Tap it and you get “oh dear, you have added all possible payment methods types.” That's a dead end on the screen that decides whether you can pay for your ride, and it only offered cash or an MTD token.</p>
+          <div class="fig-row" style="--n:1">
+            <figure class="fig"><div class="frame"><img src="../assets/img/mtd-pay-before.jpg" alt="Original payment methods screen with Cash and Ticket/Token options and an error dialog: oh dear, you have added all possible payment methods types." loading="lazy" width="1600" height="900"></div><figcaption>Before</figcaption></figure>
+            <figure class="fig"><div class="frame"><img src="../assets/img/mtd-pay-after.jpg" alt="Redesigned payment methods screen with labeled cards for Cash (default), Ticket/Token, Credit Card with inline fields, and Apple Pay or Google Pay, plus a Save button." loading="lazy" width="1600" height="900"></div><figcaption>After</figcaption></figure>
+          </div>
+          <div class="points">
+            <div class="point"><b>Every option explains itself</b><p>“Pay the driver when you board”, “Use an MTD ticket or token”. That's HMW #3: a first-time rider shouldn't have to guess.</p></div>
+            <div class="point"><b>Real ways to pay</b><p>A credit card form that opens in place, plus Apple Pay or Google Pay depending on the phone.</p></div>
+            <div class="point"><b>A clear default</b><p>The selected method is outlined and tagged “Default”, so you know what you'll be charged with.</p></div>
+            <div class="point"><b>The reassurance stays</b><p>The note that your card is only used for MTD Connect rides moved up, next to the options, where people actually read it.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>05</span>Scheduling</h2>
+        <div class="prose">
+          <p class="big">Scheduling a ride ahead of time meant opening a calendar that only told you what you didn't have.</p>
+          <p>Pick a day and the old flow said “There are no pre-scheduled rides for this day”, with a small link to start over somewhere else. Yamini and I sketched our own versions on paper, critiqued them together, and merged the best parts.</p>
+          <figure class="fig"><div class="frame"><img src="../assets/img/mtd-sketches.jpg" alt="Paper wireframes of the scheduling flow: a calendar with a big Schedule a Ride button, a set-destination screen with leave-at and arrive-by, ride options with prices, and a ride details sheet." loading="lazy" width="1600" height="900"></div><figcaption>Our paper wireframes. One big button to book, and the expected price on every option.</figcaption></figure>
+          <div class="fig-row" style="--n:1">
+            <figure class="fig"><div class="frame"><img src="../assets/img/mtd-sched-before.jpg" alt="Original Scheduled Rides calendar showing: There are no pre-scheduled rides for this day, with a small Schedule a Ride link." loading="lazy" width="740" height="830" style="max-height:560px;width:auto"></div><figcaption>Before: an empty state with a small link out.</figcaption></figure>
+          </div>
+          <figure class="fig"><div class="frame"><img src="../assets/img/mtd-sched-after.jpg" alt="Redesigned scheduling flow in three screens: a calendar with a Schedule a Ride button and a price note; Set Destination with leave-at and arrive-by and three ride options priced $2, $4 and free; Ride details with pickup, drop-off, duration and an expected price of $2 with Book Now." loading="lazy" width="1600" height="900"></div><figcaption>After: pick a day, pick a ride with its price, and confirm, in three screens.</figcaption></figure>
+          <ul>
+            <li><strong>One obvious next step.</strong> A full-width “Schedule a Ride” button replaces the small link, and booked days are marked on the calendar.</li>
+            <li><strong>Transparent pricing.</strong> Every ride option shows its price up front, and the details sheet shows the expected price right above “Book Now”. That came straight from my IA proposal.</li>
+            <li><strong>Familiar controls.</strong> Leave at / Arrive by and the passenger chip match the home screen, so scheduling feels like booking, just later.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>06</span>Building it</h2>
+        <div class="prose">
+          <p>Across four weeks, our designs went from paper wireframes to a shared design system (MTD's colors, type, and icons as components) to hi-fi screens and a connected Figma prototype. We each built our flows on the same components, so the final app reads as one product.</p>
+          <div class="fig-row" style="--n:1">
+            <figure class="fig"><div class="frame"><img src="../assets/img/mtd-pay-hifi.jpg" alt="Final hi-fi payment methods screen." loading="lazy" width="786" height="1704" style="max-height:620px;width:auto"></div><figcaption>The final payment methods screen, built on the team's components.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2><span>07</span>What I learned</h2>
+        <div class="prose">
+          <p class="big">A dead end is worse than a missing feature.</p>
+          <p>The problems our research turned up weren't missing features so much as broken promises: a label that didn't say what it did, a “+” that didn't add a passenger, a button that couldn't add a card. Most of my changes were about making the app keep its promises: a button that adds a payment method actually adds one, and a calendar leads to a booking.</p>
+          <p>Working with five other designers also taught me to design inside a system. My screens had to match Yamini's, Haley's and Rachel's flows, so we built a shared component library before anyone polished their own screens.</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="wrap">
+      <a class="next-cs" href="meal-planner.html"><p class="kicker">Next case study</p><b>Meal Planner for iOS →</b></a>
+      <footer class="mini-foot"><span>© 2026 Ethan Chan</span><a href="mailto:echan15@illinois.edu">echan15@illinois.edu</a></footer>
+    </div>
+  </main>
+</body>
+</html>

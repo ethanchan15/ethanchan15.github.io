@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1470" viewBox="80 50 360 490" stroke-linejoin="round" stroke-linecap="round">
+      <!-- back handle -->
+      <path d="M205 200 V135 C205 40 375 40 375 135 V200 H355 V135 C355 65 225 65 225 135 V200 Z" fill="#8a8a8a" stroke="#111111" stroke-width="2"></path>
+
+      <!-- body -->
+      <g>
+        <circle cx="200" cy="292" r="15" fill="#4a4a4a" stroke="#111111" stroke-width="2"></circle>
+        <circle cx="200" cy="292" r="9" fill="none" stroke="#cfcfcf" stroke-width="1.2"></circle>
+        <circle cx="200" cy="292" r="3.5" fill="#cfcfcf"></circle>
+      </g><path d="M90 200 H430 V440 H90 Z" fill="#ececec" stroke="#111111" stroke-width="2.5"></path>
+      <!-- top hem stitching -->
+      <line x1="94" y1="213" x2="426" y2="213" stroke="#111111" stroke-width="1" stroke-dasharray="5 4"></line>
+
+      <!-- pocket -->
+      <line x1="187" y1="292" x2="333" y2="292" stroke="#111111" stroke-width="2"></line>
+      <line x1="187" y1="299" x2="333" y2="299" stroke="#111111" stroke-width="1" stroke-dasharray="5 4"></line>
+      <path d="M260 398 C230 378 220 354 236 344 C247 338 257 345 260 354 C263 345 273 338 284 344 C300 354 290 378 260 398 Z" fill="none" stroke="#7a7a7a" stroke-width="1.2" stroke-dasharray="4 4"></path>
+
+      <!-- bottom band -->
+      <path d="M90 440 H430 V512 Q430 532 410 532 H110 Q90 532 90 512 Z" fill="#5c5c5c" stroke="#111111" stroke-width="2.5"></path>
+      <line x1="94" y1="448" x2="426" y2="448" stroke="#ffffff" stroke-width="1" stroke-dasharray="5 4"></line>
+
+      <!-- front straps sewn down the body -->
+      <rect x="165" y="200" width="22" height="240" fill="#2e2e2e" stroke="#111111" stroke-width="2"></rect>
+      <rect x="333" y="200" width="22" height="240" fill="#2e2e2e" stroke="#111111" stroke-width="2"></rect>
+      <g stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.8">
+        <line x1="169" y1="204" x2="169" y2="436"></line><line x1="183" y1="204" x2="183" y2="436"></line>
+        <line x1="337" y1="204" x2="337" y2="436"></line><line x1="351" y1="204" x2="351" y2="436"></line>
+      </g>
+
+      <!-- front handle -->
+      <path d="M165 200 V140 C165 30 355 30 355 140 V200 H333 V140 C333 60 187 60 187 140 V200 Z" fill="#2e2e2e" stroke="#111111" stroke-width="2"></path>
+      <path d="M176 198 V140 C176 45 344 45 344 140 V198" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.8"></path>
+
+      <!-- flower pin -->
+      
+
+      <!-- charm on right strap -->
+      <g>
+        <circle cx="358" cy="226" r="6" fill="none" stroke="#111111" stroke-width="2"></circle>
+        <line x1="362" y1="231" x2="376" y2="252" stroke="#111111" stroke-width="2"></line>
+        <circle cx="382" cy="264" r="12" fill="#2e2e2e" stroke="#111111" stroke-width="2"></circle>
+        <ellipse cx="382" cy="300" rx="15" ry="26" fill="#2e2e2e" stroke="#111111" stroke-width="2"></ellipse>
+        <circle cx="377" cy="262" r="2.5" fill="#ffffff"></circle>
+        <circle cx="387" cy="262" r="2.5" fill="#ffffff"></circle>
+        <path d="M370 298 L380 292 L380 304 Z M394 298 L384 292 L384 304 Z" fill="#a8a8a8" stroke="#111111" stroke-width="1.2"></path>
+        <g stroke="#111111" stroke-width="1.5">
+          <line x1="376" y1="324" x2="374" y2="344"></line><line x1="382" y1="326" x2="382" y2="348"></line><line x1="388" y1="324" x2="390" y2="344"></line>
+        </g>
+      </g>
+    </svg>
